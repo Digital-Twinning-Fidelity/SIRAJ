@@ -1,0 +1,22 @@
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix dc: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix : <> .
+<https://w3id.org/digital-twinning-fidelity/1.0.0> a prov:Entity;
+	 dc:title "SIRAJ: Semantic Infrastructure for Reasoning-based Assessment and Judgement of Fidelity";
+	 prov:wasAttributedTo <https://orcid.org/0009-0006-8754-8774>;
+	 dc:creator <https://orcid.org/0009-0006-8754-8774>;
+	 prov:wasAttributedTo <https://orcid.org/0000-0001-9610-2412>;
+	 dc:creator <https://orcid.org/0000-0001-9610-2412>;
+	 prov:wasAttributedTo <https://orcid.org/0000-0001-7481-0434>;
+	 dc:contributor <https://orcid.org/0000-0001-7481-0434>;
+	 prov:wasAttributedTo <https://orcid.org/0000-0003-3507-5902>;
+	 dc:contributor <https://orcid.org/0000-0003-3507-5902>;
+	 prov:wasAttributedTo <https://orcid.org/0000-0001-6023-6718>;
+	 dc:contributor <https://orcid.org/0000-0001-6023-6718>;
+	 prov:wasAttributedTo <https://orcid.org/0000-0002-1139-5795>;
+	 dc:contributor <https://orcid.org/0000-0002-1139-5795>;
+	 prov:wasAttributedTo <https://github.com/dgarijo/Widoco/>,<http://www.essepuntato.it/lode/>;
+	 prov:specializationOf <https://w3id.org/digital-twinning-fidelity>;
+	 prov:wasGeneratedAt "2026-12-11";
+.
