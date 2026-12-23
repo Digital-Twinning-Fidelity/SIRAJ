@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="https://w3id.org/digital-twinning-fidelity/fidelity#hasTemporalExtent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2006/time#hasTime"/>
+    <rdfs:domain rdf:resource="https://w3id.org/digital-twinning-fidelity/fidelity#TemporalContext"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2006/time#TemporalEntity"/>
+    <rdfs:comment>Relates a temporal context to an OWL-Time temporal entity (e.g., instant, interval) that formally specifies the time associated with the context.</rdfs:comment>
+    <rdfs:label>has Temporal Extent</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/digital-twinning-fidelity/dt#usedAsPreRegisteredTrigger">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <owl:inverseOf rdf:resource="https://w3id.org/digital-twinning-fidelity/dt#usesRecord"/>
+    <rdfs:domain rdf:resource="https://w3id.org/digital-twinning-fidelity/fidelity#Record"/>
+    <rdfs:range rdf:resource="https://w3id.org/digital-twinning-fidelity/dt#PreregisteredTrigger"/>
+    <rdfs:comment>Links a record to the preregistered trigger it contains.</rdfs:comment>
+    <rdfs:label>used as Pre-Registered Trigger</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/digital-twinning-fidelity">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/digital-twinning-fidelity/1.1.0"/>
+    <owl:imports rdf:resource="http://www.w3.org/2006/time#2016"/>
+    <owl:imports rdf:resource="https://w3id.org/digital-twinning-fidelity/dt"/>
+    <owl:imports rdf:resource="https://w3id.org/digital-twinning-fidelity/fidelity"/>
+    <owl:imports rdf:resource="https://w3id.org/digital-twinning-fidelity/sustainability"/>
+    <dcterms:contributor>Kashif Rajpoot, School of Computer Science, University of Birmingham Dubai, United Arab Emirates</dcterms:contributor>
+    <dcterms:contributor>Rami Bahsoon, School of Computer Science, University of Birmingham, United Kingdom</dcterms:contributor>
+    <dcterms:contributor>Sara Hassan, School of Computer Science, Birmingham City University, United Kingdom</dcterms:contributor>
+    <dcterms:contributor>Sebastian Thiem, Foundational Technologies, Siemens AG, Germany</dcterms:contributor>
+    <dcterms:creator>Abdel-Rahman Tawil, School of Computer Science, Birmingham City University, United Kingdom</dcterms:creator>
+    <dcterms:creator>Nizar Al-Ahmad, School of Computer Science, University of Birmingham, United Kingdom</dcterms:creator>
+    <dcterms:description>SIRAJ provides a structured conceptualisation of fidelity in data-driven digital twins. It models fidelity facets and their relationships to support reasoning about the quality, adequacy, and limitations of digital twin representations, as well as to enable the identification of potential fidelity improvements. The ontology is grounded in a comprehensive systematic literature review of 230 studies on data-driven digital twins, from which eleven distinct fidelity facets are identified and formalised.
+
+The ontology is extended with semantic concepts relevant to building digital twin environments, drawing inspiration from established ontologies and standards including SSN/SOSA, IFC, and BRICK, without re-publishing or formally importing them. It formally imports OWL-Time to support reasoning over temporal aspects and temporal fidelity. In addition, the ontology is designed to support reasoning for building-level sustainability and emissions analysis in alignment with the Greenhouse Gas (GHG) Protocol.
+
+SIRAJ adopts a modular architecture comprising three independently accessible ontology modules: (i) fidelity, (ii) digital twinning environment, and (iii) sustainability. The main SIRAJ ontology integrates these modules and OWL-Time, together with the axioms necessary to establish relationships across their respective domains. Each module can be used independently or as part of the integrated SIRAJ ontology, depending on the intended application and domain context.</dcterms:description>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by-nc/4.0/"/>
+    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-18</dcterms:modified>
+    <dcterms:rights>This ontology is released under the Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0) licence. You are free to share, adapt, and reuse the ontology for non-commercial purposes, provided that appropriate credit is given to the original authors and any modifications are indicated. Commercial use requires separate permission from the copyright holders where applicable.
+
+This ontology formally imports OWL-Time, a W3C Recommendation, to support the representation and reasoning of temporal aspects and temporal fidelity. OWL-Time is developed and maintained by the World Wide Web Consortium (W3C) and is used in accordance with its published terms.
+
+Some classes and modelling patterns in this ontology are inspired by established ontologies and standards, including SSN/SOSA, IFC, and BRICK. These ontologies are referenced via rdfs:seeAlso annotations where relevant. Conceptual correspondences may be described textually; however, no formal OWL equivalence axioms (e.g., owl:equivalentClass or owl:equivalentProperty) or explicit ontology alignment axioms are asserted unless explicitly stated.</dcterms:rights>
+    <dcterms:title>SIRAJ: Semantic Infrastructure for Reasoning-based Assessment and Judgement of Fidelity</dcterms:title>
+    <rdfs:comment>The development of this ontology was funded and supported by the University of Birmingham and the Siemens Scholarship as part of the Living Lab Project. The creators and contributors would like to thank Siemens and the University of Birmingham for their support and collaboration throughout this research.</rdfs:comment>
+    <rdfs:label>SIRAJ</rdfs:label>
+    <owl:versionInfo>1.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/digital-twinning-fidelity/fidelity#validDuring">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/digital-twinning-fidelity/sustainability#Policy"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2006/time#TemporalEntity"/>
+    <rdfs:comment>Links an entity, condition, assessment result, or assertion to the temporal period during which it is considered valid.</rdfs:comment>
+    <rdfs:label>valid During</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/digital-twinning-fidelity/fidelity#constraintAppliesDuring">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/digital-twinning-fidelity/dt#Constraint"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2006/time#TemporalEntity"/>
+    <rdfs:comment>Links a constraint to the temporal period or interval during which that constraint is applicable.</rdfs:comment>
+    <rdfs:label>constraint Applies During</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/digital-twinning-fidelity/dt#usesRecord">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/digital-twinning-fidelity/dt#PreregisteredTrigger"/>
+    <rdfs:range rdf:resource="https://w3id.org/digital-twinning-fidelity/fidelity#Record"/>
+    <rdfs:comment>Relates a pre-registered trigger to the record (schedule/booking/log) that defines it.</rdfs:comment>
+    <rdfs:label>uses Record</rdfs:label>
+  </rdf:Description>
+</rdf:RDF>
